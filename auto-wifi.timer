@@ -1,0 +1,10 @@
+[Unit]
+Description=Periodically check Ethernet and toggle Wi-Fi
+
+[Timer]
+OnBootSec=15
+OnUnitActiveSec=10
+Unit=auto-wifi.service
+
+[Install]
+WantedBy=timers.target

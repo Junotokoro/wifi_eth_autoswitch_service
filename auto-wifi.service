@@ -1,0 +1,7 @@
+[Unit]
+Description=Auto Wi-Fi toggle based on Ethernet link
+After=network.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/auto-wifi.sh
